@@ -1,0 +1,13 @@
+[package]
+name = "copy2bmp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "bmp"] }
+x11rb = "0.13"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
