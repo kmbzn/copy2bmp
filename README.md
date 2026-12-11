@@ -1,6 +1,6 @@
 # copy2bmp
 
-![copy2bmp icon](main.webp)
+<img src="main.webp" alt="copy2bmp icon" width="384" height="384">
 
 copy2bmp makes images easier to paste into KakaoTalk running under Wine. KakaoTalk accepts bitmap clipboard data but does not accept PNG clipboard data in this environment.
 
